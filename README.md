@@ -99,6 +99,16 @@ python driver_state_detection/test_impairment.py
 
 ---
 
+## Team & Contributors
+
+| Contributor | Role / Contribution | GitHub |
+| :--- | :--- | :--- |
+| **AtiyaBapuji** | Web Dashboard (`app.py`, `ui.html`), Vision Core (`main.py`, `utils.py`), Testing (`test_impairment.py`) & Integration | [@AtiyaBapuji](https://github.com/AtiyaBapuji) |
+| **aditichunara916-dev** | Eye & Drowsiness (`eye_detector.py`, PERCLOS) | [@aditichunara916-dev](https://github.com/aditichunara916-dev) |
+| **Stormtechnerd** | Head Pose & Impairment (`pose_estimation.py`, `attention_scorer.py`) | [@Stormtechnerd](https://github.com/Stormtechnerd) |
+
+---
+
 ## License & Acknowledgments
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.  
